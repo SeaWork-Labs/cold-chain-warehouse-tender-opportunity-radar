@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "冷链仓储招投标采购机会雷达"
+display_name_en: "Cold Chain Warehouse Tender Opportunity Radar"
+short_description: "查询冷链仓储（冷库建设、库内仓储设备、冷库仓储运营与冷链仓储信息化）招投标采购机会，按标的层与原文证据整理。"
+description: "查询冷链仓储招投标采购机会，覆盖冷库（保鲜库、冷冻库、速冻库、恒温恒湿库、医药冷库、气调库）新建改扩建与制冷保温工程、库内仓储设备、冷库仓储运营与冷链仓储信息化；按仓储设施、成套设备、单机设备、仓储服务、信息化分层，依据原文整理温层库容、采购阶段、资质工期、金额口径与原文证据；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $cold-chain-warehouse-tender-opportunity-radar 查询与整理冷链仓储招投标采购机会；默认全国近30个自然日第1页，可按地区、仓储环节、温层和排除条件调整，缺密钥时停止接口调用并给出开通指引。"
+examples_zh:
+  - "查全国近30天冷库建设与制冷保温工程招投标项目，先看第1页。"
+  - "查医药冷库、气调库与库内仓储设备采购，区分土建、成套设备与仓储服务分项。"
+  - "分析近6个月冷链仓储项目中标线索，说明温层库容、采购阶段和金额口径。"
+examples_en:
+  - "Find nationwide cold storage construction and refrigeration/insulation tenders from the past 30 days, starting with page one."
+  - "Find pharmaceutical and controlled-atmosphere cold stores and in-warehouse equipment, separating civil works, complete equipment and storage services."
+  - "Analyze six months of cold-chain warehouse awards by temperature zone, capacity, procurement stage and amount basis."
+interface:
+  display_name: "冷链仓储招投标采购机会雷达"
+  short_description: "查询冷链仓储（冷库建设、库内仓储设备、冷库仓储运营与冷链仓储信息化）招投标采购机会，按标的层与原文证据整理。"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $cold-chain-warehouse-tender-opportunity-radar 查询冷链仓储招投标采购机会，并按标的层与原文证据整理。"
